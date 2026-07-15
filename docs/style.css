@@ -74,6 +74,94 @@ h1 {
   color: var(--muted);
 }
 
+.article-type {
+  display: inline-block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  padding: 0.15rem 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.authors {
+  font-size: 0.98rem;
+  margin: 0.8rem 0 0.4rem;
+}
+
+.affiliations {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0 0 0.6rem;
+}
+
+.affiliations sup {
+  margin-right: 0.1rem;
+}
+
+.corresponding-author {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.tbd {
+  color: #8a5a00;
+  background: #fff6e0;
+  border-bottom: 1px dashed #8a5a00;
+  font-style: italic;
+  padding: 0 0.15em;
+}
+
+.abstract-box {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  padding: 1rem 1.2rem;
+  margin: 1.2rem 0;
+  border-radius: 2px;
+}
+
+.abstract-box h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.abstract-box p { margin: 0 0 0.6rem; }
+.abstract-box p:last-child { margin-bottom: 0; }
+
+.abstract-label {
+  font-weight: bold;
+}
+
+.meta-line {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0.4rem 0;
+}
+
+.meta-line strong {
+  color: var(--text);
+}
+
+dl.abbr-list {
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0;
+}
+
+dl.abbr-list dt {
+  font-weight: bold;
+  float: left;
+  clear: left;
+  margin-right: 0.4em;
+}
+
+dl.abbr-list dd {
+  margin: 0 0 0.3rem 3.2rem;
+}
+
 .cover-note {
   background: var(--card);
   border: 1px solid var(--rule);
